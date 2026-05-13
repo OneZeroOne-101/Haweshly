@@ -1,0 +1,16 @@
+# Haweshly — Supabase local / deploy config
+# https://supabase.com/docs/guides/cli/config
+
+project_id = "fcwbgoitcakdyemkypqh"
+
+[api]
+enabled = true
+
+[auth]
+enabled = true
+
+[functions.gemini-proxy]
+verify_jwt = true
+
+[functions.delete-account]
+verify_jwt = true

@@ -1,0 +1,11 @@
+{
+  "name": "haweshly-gemini-api",
+  "private": true,
+  "description": "Single Vercel serverless route: verifies Supabase JWT, proxies to Gemini (GEMINI_API_KEY stays server-side only).",
+  "dependencies": {
+    "@vercel/node": "^3.2.29"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
